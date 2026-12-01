@@ -2596,5 +2596,34 @@
       }
     },
     "usd_jpy": 159.54
+  },
+  {
+    "date": "2026-12-01",
+    "job": "board",
+    "gemini_calls": 3,
+    "gemini_models": {
+      "gemini-3.8-flash": 3
+    },
+    "gemini_tokens": {
+      "in": 4916,
+      "out": 326
+    },
+    "gemini_disabled_reason": "1日の無料枠の上限",
+    "claude_calls": 13,
+    "claude_models": {
+      "claude-haiku-4-5-20251001": 13
+    },
+    "claude_tokens": {
+      "in": 22943,
+      "out": 198
+    },
+    "claude_cost_usd": 0.023933000000000003,
+    "purposes": {
+      "board": {
+        "gemini": 3,
+        "claude": 13
+      }
+    },
+    "usd_jpy": 159.64
   }
 ]
