@@ -2710,5 +2710,32 @@
       }
     },
     "usd_jpy": 160.35
+  },
+  {
+    "date": "2026-12-05",
+    "job": "board",
+    "gemini_calls": 17,
+    "gemini_models": {
+      "gemini-3.8-flash": 17
+    },
+    "gemini_tokens": {
+      "in": 33622,
+      "out": 3115
+    },
+    "gemini_disabled_reason": null,
+    "claude_calls": 0,
+    "claude_models": {},
+    "claude_tokens": {
+      "in": 0,
+      "out": 0
+    },
+    "claude_cost_usd": 0.0,
+    "purposes": {
+      "board": {
+        "gemini": 17,
+        "claude": 0
+      }
+    },
+    "usd_jpy": null
   }
 ]
