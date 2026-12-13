@@ -2936,5 +2936,34 @@
       }
     },
     "usd_jpy": 161.2
+  },
+  {
+    "date": "2026-12-13",
+    "job": "board",
+    "gemini_calls": 13,
+    "gemini_models": {
+      "gemini-3.8-flash": 13
+    },
+    "gemini_tokens": {
+      "in": 18089,
+      "out": 2160
+    },
+    "gemini_disabled_reason": null,
+    "claude_calls": 2,
+    "claude_models": {
+      "claude-haiku-4-5-20251001": 2
+    },
+    "claude_tokens": {
+      "in": 5540,
+      "out": 10
+    },
+    "claude_cost_usd": 0.0055899999999999995,
+    "purposes": {
+      "board": {
+        "gemini": 13,
+        "claude": 2
+      }
+    },
+    "usd_jpy": 161.2
   }
 ]
